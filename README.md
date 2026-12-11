@@ -12,7 +12,7 @@ Run the following command in this repository and open [localhost:8000](http://lo
 
     python -m http.server 8000
 
-Measure the usable inside hoop diameter and allow a margin for the needle and fabric. The dashed circle shows the resulting stitch area. A grid fits when its four corners are inside that circle. The calculation treats each motif as a rectangle.
+Measure the inside hoop diameter and allow a margin for the needle and fabric. The dashed circle shows the resulting stitch area. Shift the grid horizontally or vertically to leave room for a seam or align with an existing motif. The layout reports clearance from the furthest corner and the smallest whole-millimeter hoop diameter that fits the arrangement.
 
 ## Verify
 

@@ -5,3 +5,8 @@ assert.equal(hoopLayout(initial).clearance, 0);
 assert.equal(hoopLayout(initial).fits, true);
 assert.equal(hoopLayout({...initial, margin:1}).fits, false);
 assert.equal(hoopLayout({...initial, gap:4}).totalHeight, 84);
+assert.equal(hoopLayout({...initial, offsetX:10, offsetY:-5}).fits, false);
+assert.equal(hoopLayout({...initial, offsetX:10, offsetY:-5}).minimumDiameter, 2 * Math.hypot(40,45));
+assert.equal(hoopLayout({...initial, offsetX:-10, offsetY:5}).minimumDiameter, 2 * Math.hypot(40,45));
+assert.throws(() => hoopLayout({...initial, margin:60}), /below the radius/);
+assert.throws(() => hoopLayout({...initial, columns:1.5}), /whole motif counts/);
